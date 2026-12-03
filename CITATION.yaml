@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Se você utilizar este código, metodologia ou base derivada em sua pesquisa ou projeto técnico, por favor cite este trabalho conforme os metadados abaixo."
+title: "Morfologia Diacrônica e Vulnerabilidade Patrimonial em São Paulo (1996–2026): Pipeline Censitário e Econometria Espacial por Quadra Fiscal"
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+authors:
+  - family-names: "da Silva"
+    given-names: "Marcos Virgílio"
+    affiliation: "Centro Universitário Belas Artes de São Paulo / Planta Consultoria e Assessoria"
+keywords:
+  - "morfologia urbana"
+  - "patrimônio cultural"
+  - "IPTU"
+  - "São Paulo"
+  - "geoprocessamento"
+  - "econometria espacial"
+  - "Índice de Moran"
+  - "LISA"
+  - "planejamento urbano"
+abstract: >-
+  Pipeline reproduzível em Python para análise morfológica diacrônica e avaliação de
+  vulnerabilidade do patrimônio edificado no município de São Paulo entre 1996 e 2026.
+  Processa 17,53 milhões de registros fiscais do IPTU em seis cortes temporais
+  (1996, 2002, 2006, 2013, 2019 e 2026), agregando-os em 62.222 quadras fiscais e
+  96 distritos, cruzando-os com oito camadas regulatórias de zoneamento (Lei nº 18.177/2024)
+  e tutela patrimonial (CONPRESP, CONDEPHAAT, IPHAN e ZEPEC-APC), e modelando clusters
+  espaciais via Índice de Moran Global e Local (LISA).
