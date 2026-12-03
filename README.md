@@ -1,5 +1,7 @@
 # Morfologia Diacrônica e Vulnerabilidade Patrimonial em São Paulo (1996–2026)
 ### Diachronic Urban Morphology and Built Heritage Vulnerability in São Paulo (1996–2026)
+[![DOI](https://zenodo.org/badge/github/1482707924.svg)](https://doi.org/10.5281/zenodo.24801080)
+
 
 **Autor / Author:** Marcos Virgílio da Silva (Arquiteto e Urbanista | Centro Universitário Belas Artes de São Paulo / Planta Consultoria e Assessoria)  
 **Licença do Código / Code License:** MIT  
